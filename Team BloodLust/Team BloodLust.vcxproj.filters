@@ -1,0 +1,517 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="99_Default">
+      <UniqueIdentifier>{757ced1b-0faf-4368-b786-95d8760ddac3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="98_Header">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="01_Object">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="00_Main">
+      <UniqueIdentifier>{4058945f-2c9a-4402-ab26-0c1a77c811b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="00_Main\00_Main">
+      <UniqueIdentifier>{1d15b537-5433-453b-b95b-16c573d53fd3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="99_Default\98_Resource">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="01_Object\00_Mouse">
+      <UniqueIdentifier>{4d7c19d6-d077-49a0-bd67-4e0317cffe72}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern">
+      <UniqueIdentifier>{0cc33733-5fd4-4ef6-94d5-adaeff435f22}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\00_AbstractFactory">
+      <UniqueIdentifier>{356defd3-d684-4663-9108-4528e8bca057}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager">
+      <UniqueIdentifier>{02136bb9-611e-4caf-be46-7bd1da9b2731}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\99_SafeDelete">
+      <UniqueIdentifier>{6031e772-6919-45fb-b5c8-205725e44cb6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager">
+      <UniqueIdentifier>{08ea7946-78de-44e0-99a1-da00f63916e9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\02_BMPMgr">
+      <UniqueIdentifier>{56659779-f3de-433f-ba02-7cd6b3e5a35c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\02_BMPMgr\00_BackGround">
+      <UniqueIdentifier>{0d21c1c0-9605-47a9-a23a-a69c0e3393f0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\03_ColligionMgr">
+      <UniqueIdentifier>{8865783c-a2ef-45aa-8ea8-b50d7e7efbdd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\01_ObjMgr">
+      <UniqueIdentifier>{645861da-9aaa-4df5-ad64-16c0e7e371f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\01_SelectCharacter">
+      <UniqueIdentifier>{93d6d451-849d-439d-a631-7f1a582fcd8c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\01_SelectCharacter">
+      <UniqueIdentifier>{190a9560-c7d8-42af-b447-26382c63d72f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\00_Logo">
+      <UniqueIdentifier>{f07987cf-05f0-4dec-b59f-b8d03dfde57d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\02_Tutorial">
+      <UniqueIdentifier>{f6640f2b-2951-47a0-8841-beef37279ba3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\03_WorldMap">
+      <UniqueIdentifier>{5ba3a7c2-476e-4b1a-848d-143e7f83aa3f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\05_KeyMgr">
+      <UniqueIdentifier>{22c4cbdf-f680-4c8c-af6b-536a37783489}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\02_WorldMap">
+      <UniqueIdentifier>{27d84948-334a-4430-8729-e5dcead20008}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt">
+      <UniqueIdentifier>{4faee599-e438-4e76-be87-032934b167b9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map">
+      <UniqueIdentifier>{3c94dd64-3376-4ec0-a12e-0a3226d68d7d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town">
+      <UniqueIdentifier>{1645bfea-8c0f-4138-b542-89a34ea16b61}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\01_Castle">
+      <UniqueIdentifier>{3fb6472e-e89b-470c-ba11-5ad189fbe555}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\02_Raid">
+      <UniqueIdentifier>{60780500-d869-4475-9a0c-ceff0584e256}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\01_Chpt2_Map">
+      <UniqueIdentifier>{ae05331a-3748-4fa5-81f5-06194d440b65}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\01_Chpt2_Map\00_Town">
+      <UniqueIdentifier>{84fa5122-a1a0-4f18-9b72-ceb5f780a79f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\01_Chpt2_Map\01_Castle">
+      <UniqueIdentifier>{a4503f44-392d-43de-b3e0-a66954aa592d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\01_Chpt2_Map\02_Raid">
+      <UniqueIdentifier>{9c460338-1e7f-4e18-83af-71500ce6ccca}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\00_Player">
+      <UniqueIdentifier>{33432797-04cc-4111-9cef-1cd41ba0fa6e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\00_Roco">
+      <UniqueIdentifier>{b5db8009-c0c4-4b4b-8191-c6e2bf30bcf2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\01_Liba">
+      <UniqueIdentifier>{f0331217-fb1d-456d-b71c-1653603f1972}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\02_veroy">
+      <UniqueIdentifier>{3f1a0a9f-1180-4ae1-b5b8-87aa26f1b726}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\03_Sea">
+      <UniqueIdentifier>{bf06c3ed-419e-4052-a0e9-9d469455dd03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\04_Tree">
+      <UniqueIdentifier>{97d5a8b1-a3d1-41bf-9b45-2d8480091153}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\05_Ballon">
+      <UniqueIdentifier>{d81e2e38-6a92-41ef-8d74-560054391795}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\03_Town">
+      <UniqueIdentifier>{0a69d3f5-1e79-4139-a90a-814708a5c16b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\03_Town\00_Chpt1">
+      <UniqueIdentifier>{262634ca-53e9-4c3b-9a9d-898a3ec4a0be}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\03_Town\00_Chpt1\06_Ravenstern">
+      <UniqueIdentifier>{5f93ac68-1927-497f-9c7d-4a208c7b54e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\00_Alponso">
+      <UniqueIdentifier>{445ee1ce-f105-4134-97a4-829d87df8fbd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\06_ScrollManager">
+      <UniqueIdentifier>{0fe4dd74-ef3e-4799-8ee3-b108053038a6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\00_CastleMaster">
+      <UniqueIdentifier>{b89d3aad-2263-4883-8d63-42528d116252}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\00_Catepault">
+      <UniqueIdentifier>{3dfc68ef-1937-4886-9520-b7db33123c44}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\00_Catepault\00_Bullet">
+      <UniqueIdentifier>{dcd398cc-6aba-4e98-bf7c-06ac094910e4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\07_EffectManager">
+      <UniqueIdentifier>{2e3d0d01-51e3-4b2d-8a1d-349c96083427}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\07_EffectManager\02_Effect">
+      <UniqueIdentifier>{1610308d-5b48-40ef-b285-323ed6205427}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\07_EffectManager\02_Effect\00_Monster_Death">
+      <UniqueIdentifier>{8be946b1-b693-476e-8b8e-c57e7c188ec3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\00_Player\00_Monster_Boom">
+      <UniqueIdentifier>{dc1a7cd4-8812-47d4-8a7e-9c7415c9dac1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\03_Town\00_Chpt1\00_Roco">
+      <UniqueIdentifier>{4c14be6b-73e2-4d61-ba07-8b4cf4779acc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\07_EffectManager\02_Effect\01_Knights_Death">
+      <UniqueIdentifier>{4f479dc6-c189-4b22-ac8f-f68cffce11f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="01_Object\00_Player\01_Knights_Boom">
+      <UniqueIdentifier>{1a37ee83-5ab4-4779-8ae2-fc569f6c1ab0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="97_DesignPattern\01_Manager\08_SoundMgr">
+      <UniqueIdentifier>{b8bf787e-2b99-42cb-825e-c9a53687c58b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="stdafx.h">
+      <Filter>98_Header</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>99_Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Team BloodLust.h">
+      <Filter>99_Default</Filter>
+    </ClInclude>
+    <ClInclude Include="Main.h">
+      <Filter>00_Main\00_Main</Filter>
+    </ClInclude>
+    <ClInclude Include="Obj.h">
+      <Filter>01_Object</Filter>
+    </ClInclude>
+    <ClInclude Include="Define.h">
+      <Filter>98_Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Extern.h">
+      <Filter>98_Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Mouse.h">
+      <Filter>01_Object\00_Mouse</Filter>
+    </ClInclude>
+    <ClInclude Include="Struct.h">
+      <Filter>98_Header</Filter>
+    </ClInclude>
+    <ClInclude Include="AbstractFactory.h">
+      <Filter>97_DesignPattern\00_AbstractFactory</Filter>
+    </ClInclude>
+    <ClInclude Include="TypeDef.h">
+      <Filter>98_Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Enum.h">
+      <Filter>98_Header</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>99_Default\98_Resource</Filter>
+    </ClInclude>
+    <ClInclude Include="ColligionMgr.h">
+      <Filter>97_DesignPattern\01_Manager\03_ColligionMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="BMPMgr.h">
+      <Filter>97_DesignPattern\01_Manager\02_BMPMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="BG_Bitmap.h">
+      <Filter>97_DesignPattern\01_Manager\02_BMPMgr\00_BackGround</Filter>
+    </ClInclude>
+    <ClInclude Include="SafeDelete.h">
+      <Filter>97_DesignPattern\99_SafeDelete</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjMgr.h">
+      <Filter>97_DesignPattern\01_Manager\01_ObjMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="SceneMgr.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Scene.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager</Filter>
+    </ClInclude>
+    <ClInclude Include="SelectCharacter.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\01_SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Fallen.h">
+      <Filter>01_Object\01_SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Plague.h">
+      <Filter>01_Object\01_SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Destroy.h">
+      <Filter>01_Object\01_SelectCharacter</Filter>
+    </ClInclude>
+    <ClInclude Include="Logo.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\00_Logo</Filter>
+    </ClInclude>
+    <ClInclude Include="KeyMgr.h">
+      <Filter>97_DesignPattern\01_Manager\05_KeyMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="Tutorial.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\02_Tutorial</Filter>
+    </ClInclude>
+    <ClInclude Include="WorldMap.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\03_WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Chpt1.h">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Chpt2.h">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Chpt3.h">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Chpt4.h">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Select_Chpt5.h">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClInclude>
+    <ClInclude Include="Player.h">
+      <Filter>01_Object\00_Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Chpt1.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map</Filter>
+    </ClInclude>
+    <ClInclude Include="Castle.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\01_Castle</Filter>
+    </ClInclude>
+    <ClInclude Include="Chpt1_Obj.h">
+      <Filter>01_Object\03_Town\00_Chpt1</Filter>
+    </ClInclude>
+    <ClInclude Include="Ravenstern.h">
+      <Filter>01_Object\03_Town\00_Chpt1\06_Ravenstern</Filter>
+    </ClInclude>
+    <ClInclude Include="Roco.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\00_Roco</Filter>
+    </ClInclude>
+    <ClInclude Include="InsideCastle.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\01_Castle</Filter>
+    </ClInclude>
+    <ClInclude Include="InsideRaven.h">
+      <Filter>01_Object\03_Town\00_Chpt1\06_Ravenstern</Filter>
+    </ClInclude>
+    <ClInclude Include="Alponso.h">
+      <Filter>01_Object\00_Alponso</Filter>
+    </ClInclude>
+    <ClInclude Include="ScrollMgr.h">
+      <Filter>97_DesignPattern\01_Manager\06_ScrollManager</Filter>
+    </ClInclude>
+    <ClInclude Include="CastleMaster.h">
+      <Filter>01_Object\00_CastleMaster</Filter>
+    </ClInclude>
+    <ClInclude Include="Catepault.h">
+      <Filter>01_Object\00_Catepault</Filter>
+    </ClInclude>
+    <ClInclude Include="CAtepaultL.h">
+      <Filter>01_Object\00_Catepault</Filter>
+    </ClInclude>
+    <ClInclude Include="EffectMgr.h">
+      <Filter>97_DesignPattern\01_Manager\07_EffectManager</Filter>
+    </ClInclude>
+    <ClInclude Include="Effect.h">
+      <Filter>97_DesignPattern\01_Manager\07_EffectManager\02_Effect</Filter>
+    </ClInclude>
+    <ClInclude Include="Monster_Death.h">
+      <Filter>97_DesignPattern\01_Manager\07_EffectManager\02_Effect\00_Monster_Death</Filter>
+    </ClInclude>
+    <ClInclude Include="Monster_Boom.h">
+      <Filter>01_Object\00_Player\00_Monster_Boom</Filter>
+    </ClInclude>
+    <ClInclude Include="Battle_Roco.h">
+      <Filter>01_Object\03_Town\00_Chpt1\00_Roco</Filter>
+    </ClInclude>
+    <ClInclude Include="CastleUI.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\01_Castle</Filter>
+    </ClInclude>
+    <ClInclude Include="RavensternUI.h">
+      <Filter>01_Object\03_Town\00_Chpt1\06_Ravenstern</Filter>
+    </ClInclude>
+    <ClInclude Include="Knights.h">
+      <Filter>01_Object\00_Player</Filter>
+    </ClInclude>
+    <ClInclude Include="Knights_Death.h">
+      <Filter>97_DesignPattern\01_Manager\07_EffectManager\02_Effect\01_Knights_Death</Filter>
+    </ClInclude>
+    <ClInclude Include="Knights_Boom.h">
+      <Filter>01_Object\00_Player\01_Knights_Boom</Filter>
+    </ClInclude>
+    <ClInclude Include="RocoDestroy.h">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\00_Roco</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundMgr.h">
+      <Filter>97_DesignPattern\01_Manager\08_SoundMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="DepPeople.h">
+      <Filter>01_Object\00_Player</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="stdafx.cpp">
+      <Filter>99_Default</Filter>
+    </ClCompile>
+    <ClCompile Include="Team BloodLust.cpp">
+      <Filter>00_Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Main.cpp">
+      <Filter>00_Main\00_Main</Filter>
+    </ClCompile>
+    <ClCompile Include="Obj.cpp">
+      <Filter>01_Object</Filter>
+    </ClCompile>
+    <ClCompile Include="Mouse.cpp">
+      <Filter>01_Object\00_Mouse</Filter>
+    </ClCompile>
+    <ClCompile Include="ColligionMgr.cpp">
+      <Filter>97_DesignPattern\01_Manager\03_ColligionMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="BMPMgr.cpp">
+      <Filter>97_DesignPattern\01_Manager\02_BMPMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="BG_Bitmap.cpp">
+      <Filter>97_DesignPattern\01_Manager\02_BMPMgr\00_BackGround</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjMgr.cpp">
+      <Filter>97_DesignPattern\01_Manager\01_ObjMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="SceneMgr.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Scene.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager</Filter>
+    </ClCompile>
+    <ClCompile Include="SelectCharacter.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\01_SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Fallen.cpp">
+      <Filter>01_Object\01_SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Plague.cpp">
+      <Filter>01_Object\01_SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Destroy.cpp">
+      <Filter>01_Object\01_SelectCharacter</Filter>
+    </ClCompile>
+    <ClCompile Include="Logo.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\00_Logo</Filter>
+    </ClCompile>
+    <ClCompile Include="KeyMgr.cpp">
+      <Filter>97_DesignPattern\01_Manager\05_KeyMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="Tutorial.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\02_Tutorial</Filter>
+    </ClCompile>
+    <ClCompile Include="WorldMap.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\03_WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Chpt1.cpp">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Chpt2.cpp">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Chpt3.cpp">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Chpt4.cpp">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Select_Chpt5.cpp">
+      <Filter>01_Object\02_WorldMap</Filter>
+    </ClCompile>
+    <ClCompile Include="Player.cpp">
+      <Filter>01_Object\00_Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Chpt1.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map</Filter>
+    </ClCompile>
+    <ClCompile Include="Castle.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\01_Castle</Filter>
+    </ClCompile>
+    <ClCompile Include="Chpt1_Obj.cpp">
+      <Filter>01_Object\03_Town\00_Chpt1</Filter>
+    </ClCompile>
+    <ClCompile Include="Ravenstern.cpp">
+      <Filter>01_Object\03_Town\00_Chpt1\06_Ravenstern</Filter>
+    </ClCompile>
+    <ClCompile Include="Roco.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\00_Roco</Filter>
+    </ClCompile>
+    <ClCompile Include="InsideCastle.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\01_Castle</Filter>
+    </ClCompile>
+    <ClCompile Include="InsideRaven.cpp">
+      <Filter>01_Object\03_Town\00_Chpt1\06_Ravenstern</Filter>
+    </ClCompile>
+    <ClCompile Include="Alponso.cpp">
+      <Filter>01_Object\00_Alponso</Filter>
+    </ClCompile>
+    <ClCompile Include="ScrollMgr.cpp">
+      <Filter>97_DesignPattern\01_Manager\06_ScrollManager</Filter>
+    </ClCompile>
+    <ClCompile Include="CastleMaster.cpp">
+      <Filter>01_Object\00_CastleMaster</Filter>
+    </ClCompile>
+    <ClCompile Include="Catepault.cpp">
+      <Filter>01_Object\00_Catepault</Filter>
+    </ClCompile>
+    <ClCompile Include="CAtepaultL.cpp">
+      <Filter>01_Object\00_Catepault</Filter>
+    </ClCompile>
+    <ClCompile Include="EffectMgr.cpp">
+      <Filter>97_DesignPattern\01_Manager\07_EffectManager</Filter>
+    </ClCompile>
+    <ClCompile Include="Effect.cpp">
+      <Filter>97_DesignPattern\01_Manager\07_EffectManager\02_Effect</Filter>
+    </ClCompile>
+    <ClCompile Include="Monster_Death.cpp">
+      <Filter>97_DesignPattern\01_Manager\07_EffectManager\02_Effect\00_Monster_Death</Filter>
+    </ClCompile>
+    <ClCompile Include="Monster_Boom.cpp">
+      <Filter>01_Object\00_Player\00_Monster_Boom</Filter>
+    </ClCompile>
+    <ClCompile Include="Battle_Roco.cpp">
+      <Filter>01_Object\03_Town\00_Chpt1\00_Roco</Filter>
+    </ClCompile>
+    <ClCompile Include="CastleUI.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\01_Castle</Filter>
+    </ClCompile>
+    <ClCompile Include="RavensternUI.cpp">
+      <Filter>01_Object\03_Town\00_Chpt1\06_Ravenstern</Filter>
+    </ClCompile>
+    <ClCompile Include="Knights.cpp">
+      <Filter>01_Object\00_Player</Filter>
+    </ClCompile>
+    <ClCompile Include="Knights_Death.cpp">
+      <Filter>97_DesignPattern\01_Manager\07_EffectManager\02_Effect\01_Knights_Death</Filter>
+    </ClCompile>
+    <ClCompile Include="Knights_Boom.cpp">
+      <Filter>01_Object\00_Player\01_Knights_Boom</Filter>
+    </ClCompile>
+    <ClCompile Include="RocoDestroy.cpp">
+      <Filter>97_DesignPattern\01_Manager\04_SceneManager\04_Chpt\00_Chpt1_Map\00_Town\00_Roco</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundMgr.cpp">
+      <Filter>97_DesignPattern\01_Manager\08_SoundMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="DepPeople.cpp">
+      <Filter>01_Object\00_Player</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="Team BloodLust.rc">
+      <Filter>99_Default\98_Resource</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="small.ico">
+      <Filter>99_Default\98_Resource</Filter>
+    </Image>
+    <Image Include="Team BloodLust.ico">
+      <Filter>99_Default\98_Resource</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
